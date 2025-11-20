@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz@0,14..32;1,14..32&display=swap');
+@import "tailwindcss";
+
+* {
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  @apply bg-slate-100;
+}
+
+label {
+  @apply text-purple-600 font-bold block text-sm lg:text-base mb-2;
+}
+
+input, textarea {
+  @apply py-3 px-2 rounded bg-transparent border border-purple-600 placeholder-purple-400 text-purple-600 outline-none focus:ring-4 focus:ring-purple-300 w-full;
+}
+
+.pop:hover {
+  animation: pop 0.2s linear;
+}
+
+@keyframes pop{
+  0% {
+    transform: scale(1);
+  }50% {
+    transform: scale(1.08);
+  }100% {
+    transform: scale(1.06);
+  }
+}
